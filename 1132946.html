@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>1132946</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#06b6d4;--muted:#9ca3af}
+    html,body{height:100%;margin:0;font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Noto Sans, "Microsoft JhengHei", Arial;}
+    body{background:linear-gradient(180deg,#071025 0%, #07112a 100%);display:flex;align-items:center;justify-content:center;color:white}
+    .card{width:min(720px,92%);background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:16px;padding:32px;box-shadow:0 8px 30px rgba(2,6,23,0.7);border:1px solid rgba(255,255,255,0.03)}
+    .header{display:flex;align-items:center;gap:16px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px}
+    h1{margin:0;font-size:28px;letter-spacing:0.4px}
+    p.lead{margin:8px 0 20px;color:var(--muted)}
+    .student-id{display:flex;align-items:center;gap:16px;padding:20px;border-radius:12px;background:rgba(255,255,255,0.02);border:1px dashed rgba(255,255,255,0.03)}
+    .id-badge{font-size:40px;font-weight:700;background:linear-gradient(90deg,#fff, rgba(255,255,255,0.6));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .meta{color:var(--muted);font-size:14px}
+    .footer{margin-top:18px;color:var(--muted);font-size:13px}
+    @media (max-width:480px){.id-badge{font-size:32px}.card{padding:20px}}
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <div class="header">
+      <div class="logo">ST</div>
+      <div>
+        <h1>學生資訊頁面</h1>
+        <p class="lead">此頁面主要呈現學號資訊，頁籤標題已設定為 <strong>1132946</strong>。</p>
+      </div>
+    </div>
+
+    <section style="margin-top:22px">
+      <div class="student-id">
+        <div>
+          <div class="meta">學號</div>
+          <div class="id-badge" aria-label="學號 1132946">1132946</div>
+        </div>
+        <div style="margin-left:auto;text-align:right">
+          <div class="meta">姓名</div>
+          <div>—（可於此處填入姓名）</div>
+        </div>
+      </div>
+
+      <div class="footer">
+        提示：這是一個範例頁面。需要我幫你加入更多欄位（班級、系所、聯絡資訊、匯出列印按鈕等）嗎？
+      </div>
+    </section>
+  </main>
+</body>
+</html>
